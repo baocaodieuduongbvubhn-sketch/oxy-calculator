@@ -216,8 +216,8 @@
         let V = selectedVolume;
         let F = currentFlow;
         
-        // Công thức cốt lõi SKKN: T = (P * V * 0.85) / F
-        let totalMinutes = Math.floor((P * V * 0.85) / F);
+        // Công thức cốt lõi SKKN: T = ((P-14) * V) / F
+        let totalMinutes = Math.floor(((P-14) * V) / F);
         
         let hours = Math.floor(totalMinutes / 60);
         let minutes = totalMinutes % 60;
